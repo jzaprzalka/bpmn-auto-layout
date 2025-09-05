@@ -14,9 +14,9 @@ import 'bpmn-js/dist/assets/bpmn-font/css/bpmn-embedded.css';
 
 import './app.css';
 
-import diagram from './diagram.bpmn';
+import diagram from './from_bpmn_process.bpmn';
 
-let fileName = 'diagram.bpmn';
+let fileName = 'from_bpmn_process.bpmn';
 
 const modeler = new Modeler({
   container: '#modeler',

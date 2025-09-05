@@ -1,0 +1,3 @@
+*.bpmn
+!manual_pools_lanes.bpmn
+!diagram.bpmn
